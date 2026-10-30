@@ -1,0 +1,26 @@
+name: Check Brevo edition
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm --dir mail-worker install --frozen-lockfile
+      - run: pnpm --dir mail-vue install --frozen-lockfile
+      - run: pnpm --dir mail-worker test:brevo
+      - run: pnpm --dir mail-worker test:brevo:integration
+      - run: pnpm --dir mail-worker exec wrangler deploy --dry-run --outdir ../build-check
+        env:
+          WRANGLER_SEND_METRICS: 'false'
