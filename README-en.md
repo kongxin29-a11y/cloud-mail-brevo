@@ -1,4 +1,4 @@
-> **Cloud Mail v3.4.0 — Brevo edition** · [Brevo 配置与部署 / Setup](BREVO.md)
+> Source: [maillab/cloud-mail](https://github.com/maillab/cloud-mail). [Brevo setup](BREVO.md)
 
 <p align="center">
     <img src="doc/demo/logo.png" width="80px" />

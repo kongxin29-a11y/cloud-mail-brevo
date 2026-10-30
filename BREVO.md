@@ -1,6 +1,6 @@
-# Cloud Mail v3.4.0 · Brevo edition
+# Cloud Mail · Brevo 配置与部署
 
-基于 [maillab/cloud-mail v3.4.0](https://github.com/maillab/cloud-mail/releases/tag/v3.4.0)，基础提交 `c0009ddae326197e22c44986b6537ca7d97e803a`。保留上游 MIT 许可证。
+来源于 [maillab/cloud-mail](https://github.com/maillab/cloud-mail)。
 
 ## 配置发信
 
