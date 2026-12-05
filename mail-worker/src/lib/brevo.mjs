@@ -6,6 +6,8 @@ export async function sendBrevoEmail(apiKey, params, fetcher = fetch) {
   const body = {
     sender: { email: params.accountEmail, name: params.name },
     to: params.receiveEmail.map(email => ({ email })),
+    ...(params.ccEmail?.length ? { cc: params.ccEmail.map(email => ({ email })) } : {}),
+    ...(params.bccEmail?.length ? { bcc: params.bccEmail.map(email => ({ email })) } : {}),
     replyTo: { email: params.accountEmail, name: params.name },
     subject: params.subject,
   };
