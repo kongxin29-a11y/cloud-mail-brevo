@@ -1,9 +1,9 @@
-> 来源于 [maillab/cloud-mail](https://github.com/maillab/cloud-mail)。[Brevo 配置与部署](BREVO.md)
+> 本仓库基于 [maillab/cloud-mail](https://github.com/maillab/cloud-mail)，同步上游功能并适配 Brevo 事务邮件发送。[Brevo 配置与部署](BREVO.md)
 
 <p align="center">
     <img src="doc/demo/logo.png" width="80px" />
     <h1 align="center">Cloud Mail</h1>
-    <p align="center"><strong>基于 Cloudflare 的一站式邮箱服务平台</strong></p>
+    <p align="center"><strong>基于 Cloudflare 的一站式邮箱服务平台 · 集成 Brevo 事务邮件发送</strong></p>
     <p align="center">
         <a href="https://www.cloudflare.com/" target="_blank">
             <img src="https://img.shields.io/badge/Cloudflare-F38020?labelColor=F38020&amp;color=F38020&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
