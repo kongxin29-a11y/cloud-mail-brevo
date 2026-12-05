@@ -110,46 +110,31 @@
 ## 目录结构
 
 ```
-cloud-mail
-├── mail-worker                    # worker后端项目
+cloud-mail-brevo
+├── .github
+│   └── workflows
+│       └── check.yml              # Brevo 检查工作流
+├── BREVO.md                       # Brevo 配置与部署说明
+├── mail-worker                    # Worker 后端项目
 │   ├── src
-│   │   ├── api                    # api接口层
-│   │   ├── const                  # 项目常量
-│   │   ├── dao                    # 数据访问层
-│   │   ├── email                  # 邮件处理接收
-│   │   ├── entity                 # 数据库实体
-│   │   ├── error                  # 自定义异常
-│   │   ├── hono                   # web框架配置、拦截器、全局异常等
-│   │   ├── i18n                   # 语言国际化
-│   │   ├── init                   # 数据库缓存初始化
-│   │   ├── model                  # 响应体数据封装
-│   │   ├── security               # 身份权限认证
-│   │   ├── service                # 业务服务层
-│   │   ├── template               # 消息模板
-│   │   ├── utils                  # 工具类
+│   │   ├── api
+│   │   │   └── brevo-api.js       # Brevo 投递状态 Webhook 接口
+│   │   ├── lib
+│   │   │   └── brevo.mjs          # Brevo 发信与事件处理工具
+│   │   ├── service
+│   │   │   ├── brevo-service.js   # 处理 Brevo 投递状态
+│   │   │   └── email-service.js   # 邮件发送及渠道选择
+│   │   ├── websocket              # 实时邮件通知
 │   │   └── index.js               # 入口文件
-│   ├── pageckge.json              # 项目依赖
-│   └── wrangler.toml              # 项目配置
-│
-├── mail-vue                       # vue前端项目
-│   ├── src
-│   │   ├── axios                  # axios配置
-│   │   ├── components             # 自定义组件
-│   │   ├── echarts                # echarts组件导入
-│   │   ├── i18n                   # 语言国际化
-│   │   ├── init                   # 入站初始化
-│   │   ├── layout                 # 主体布局组件
-│   │   ├── perm                   # 权限认证
-│   │   ├── request                # api接口
-│   │   ├── router                 # 路由配置
-│   │   ├── store                  # 全局状态管理
-│   │   ├── utils                  # 工具类
-│   │   ├── views                  # 页面组件
-│   │   ├── app.vue                # 入口组件
-│   │   ├── main.js                # 入口js
-│   │   └── style.css              # 全局css
+│   ├── test
+│   │   ├── brevo-service.spec.js
+│   │   └── brevo.test.mjs
 │   ├── package.json               # 项目依赖
-└── └── env.release                # 项目配置
+│   ├── vitest.brevo.config.mjs    # Brevo 集成测试配置
+│   └── wrangler.toml              # 项目配置
+└── mail-vue                       # Vue 前端项目
+    └── src
+        └── websocket              # 实时邮件通知客户端
 ```
 
 ## 许可证
