@@ -1,9 +1,9 @@
-> Source: [maillab/cloud-mail](https://github.com/maillab/cloud-mail). [Brevo setup](BREVO.md)
+> Based on [maillab/cloud-mail](https://github.com/maillab/cloud-mail), this edition syncs upstream features and adapts transactional email delivery to Brevo. See [Brevo setup and deployment](BREVO.md).
 
 <p align="center">
     <img src="doc/demo/logo.png" width="80px" />
     <h1 align="center">Cloud Mail</h1>
-    <p align="center">An all-in-one email service platform powered by Cloudflare</p>
+    <p align="center">An all-in-one Cloudflare email service with Brevo transactional email integration.</p>
     <p align="center">
         <a href="https://www.cloudflare.com/" target="_blank">
             <img src="https://img.shields.io/badge/Cloudflare-F38020?labelColor=F38020&amp;color=F38020&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
