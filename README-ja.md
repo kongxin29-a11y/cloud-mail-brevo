@@ -1,7 +1,9 @@
+> 本リポジトリは [maillab/cloud-mail](https://github.com/maillab/cloud-mail) をベースに、上流機能を取り込み、Brevo のトランザクションメールに対応しています。[設定・デプロイ手順](BREVO.md)をご覧ください。
+
 <p align="center">
     <img src="doc/demo/logo.png" width="80px" />
     <h1 align="center">Cloud Mail</h1>
-    <p align="center">An all-in-one email service platform powered by Cloudflare</p>
+    <p align="center">Cloudflare を利用したオールインワンのメールサービス、Brevo トランザクションメール対応版</p>
     <p align="center">
         <a href="https://www.cloudflare.com/" target="_blank">
             <img src="https://img.shields.io/badge/Cloudflare-F38020?labelColor=F38020&amp;color=F38020&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
