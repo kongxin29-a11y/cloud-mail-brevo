@@ -8,12 +8,12 @@ enabled = true
 
 #[[d1_databases]]
 #binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+#database_name = "cloudmail"		# D1 database name
+#database_id = "117c7bda-c7c8-41b6-8ce0-071a6bc7935a"		# D1 database id
 
 #[[kv_namespaces]]
 #binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+#id = "8221112866944b68a230613310d53026"					# KV namespace id
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
